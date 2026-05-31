@@ -16,4 +16,10 @@
 
 [Schémas du boîtier extérieur](https://github.com/Theo-Cahuzac/TFE/wiki/Sch%C3%A9ma-du-bo%C3%AEtier-ext%C3%A9rieur)
 
+## Modèles 3D
+
+[boîtier de contrôle](url)
+
+[Boîte de couverture murale](url)
+
 [Schéma d'interaction](https://github.com/Theo-Cahuzac/TFE/wiki/Sch%C3%A9ma-d'interaction)

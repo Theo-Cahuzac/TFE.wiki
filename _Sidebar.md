@@ -4,14 +4,16 @@
 
 [Contraintes et solutions existantes](https://github.com/Theo-Cahuzac/TFE/wiki/Contraintes-et-solutions-existante)
 
-[text](Choix des matériaux)
+[Fonctionnalités](url)
 
-[text](Choix des technologies)
+[Choix des matériaux]()
+
+[Choix des technologies]()
 
 ## Schémas 
 
-[text](Schémas des boîtiers de contrôle)
+[Schémas des boîtiers de contrôle](https://github.com/Theo-Cahuzac/TFE/wiki/Sch%C3%A9mas-des-bo%C3%AEtiers-de-contr%C3%B4le)
 
-[text](Schémas du boîtier extérieur)
+[Schémas du boîtier extérieur](https://github.com/Theo-Cahuzac/TFE/wiki/Sch%C3%A9ma-du-bo%C3%AEtier-ext%C3%A9rieur)
 
-[text](Schéma d'interaction)
+[Schéma d'interaction](https://github.com/Theo-Cahuzac/TFE/wiki/Sch%C3%A9ma-d'interaction)

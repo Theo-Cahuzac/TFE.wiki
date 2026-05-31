@@ -8,7 +8,7 @@
 
 [Choix des composants](https://github.com/Theo-Cahuzac/TFE/wiki/Choix-des-composants)
 
-[Choix des technologies]()
+[Choix des technologies](https://github.com/Theo-Cahuzac/TFE/wiki/Choix-des-technologies)
 
 ## Schémas 
 

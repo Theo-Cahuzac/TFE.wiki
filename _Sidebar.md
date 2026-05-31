@@ -6,7 +6,7 @@
 
 [Fonctionnalités](url)
 
-[Choix des matériaux]()
+[Choix des composants](https://github.com/Theo-Cahuzac/TFE/wiki/Choix-des-composants)
 
 [Choix des technologies]()
 

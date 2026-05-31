@@ -4,4 +4,6 @@ Ce wiki reprend des informations, des schémas et des designs de mon TFE. Il por
 
 Tout est contrôlé par le Hub central, qui est un Raspberry Pi 4 fonctionnant sous Home Assistant OS. Home assistant est accessible depuis n'importe quel appareil connecté au réseau local.
 
+***
+
 Auteur : Théo Cahuzac
